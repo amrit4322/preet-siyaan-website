@@ -101,8 +101,8 @@
     "enabled": true,
     "type": "punjabi-performer-reveal",
     "brandLine": "The Royal Spirit of Punjab",
-    "durationMs": 5500,
-    "playOncePerSession": false,
+    "durationMs": 3500,
+    "playOncePerSession": true,
     "sessionKey": "preetsiyaan-intro-reveal-v2",
     "showSkipButton": true,
     "camera": {
