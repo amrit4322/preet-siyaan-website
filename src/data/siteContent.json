@@ -48,12 +48,30 @@
   },
   "navigation": {
     "items": [
-      { "label": "Home", "href": "#home" },
-      { "label": "About", "href": "#about" },
-      { "label": "Experiences", "href": "#services" },
-      { "label": "Gallery", "href": "#gallery" },
-      { "label": "Events", "href": "#events" },
-      { "label": "Contact", "href": "#contact" }
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Experiences",
+        "href": "#services"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Events",
+        "href": "#events"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
     ],
     "ctaLabel": "Book now",
     "ctaHref": "#contact"
@@ -62,23 +80,33 @@
     "eyebrow": "Punjabi wedding & cultural entertainment",
     "heading": "Where Punjab celebrates in royal style.",
     "description": "Live Jago, folk artistry, dhol, hosting and production—shaped into one unforgettable celebration.",
-    "primaryButton": { "label": "Book your celebration", "href": "#contact" },
-    "secondaryButton": { "label": "Explore our experiences", "href": "#services" },
+    "primaryButton": {
+      "label": "Book your celebration",
+      "href": "#contact"
+    },
+    "secondaryButton": {
+      "label": "Explore our experiences",
+      "href": "#services"
+    },
     "image": "/images/preetsiyaan-royal-hero.png",
     "imageAlt": "An original editorial scene featuring an ornamental Jago vessel and dhol in a royal Punjabi courtyard",
     "scrollLabel": "Scroll to enter",
-    "animationFlags": { "parallax": true, "particles": true, "pointerLight": true }
+    "animationFlags": {
+      "parallax": true,
+      "particles": true,
+      "pointerLight": true
+    }
   },
   "introAnimation": {
     "enabled": true,
     "type": "punjabi-performer-reveal",
     "brandLine": "The Royal Spirit of Punjab",
-    "durationMs": 4000,
+    "durationMs": 5500,
     "playOncePerSession": false,
     "sessionKey": "preetsiyaan-intro-reveal-v2",
     "showSkipButton": true,
     "camera": {
-      "initialHeroScale": 0.78,
+      "initialHeroScale": 0.70,
       "finalHeroScale": 1,
       "enableDollyEffect": true,
       "perspective": 1600
@@ -153,12 +181,21 @@
       "From the first dhol beat to the final dance-floor moment, each enquiry begins with your people, your traditions and the atmosphere you want to create."
     ],
     "contentStatus": "Editable brand introduction based on the verified public service profile; replace with an approved founder story when available.",
-    "image": "/images/preetsiyaan-royal-hero.png",
+    "image": "/images/profile.png",
     "imageAlt": "Ornamental brass Jago vessel with traditional dhol and phulkari-inspired textiles",
     "highlights": [
-      { "value": "Live", "label": "performance energy" },
-      { "value": "Folk", "label": "Punjabi artistry" },
-      { "value": "One", "label": "coordinated celebration" }
+      {
+        "value": "Live",
+        "label": "performance energy"
+      },
+      {
+        "value": "Folk",
+        "label": "Punjabi artistry"
+      },
+      {
+        "value": "One",
+        "label": "coordinated celebration"
+      }
     ]
   },
   "services": [
@@ -174,7 +211,11 @@
       "galleryImages": [],
       "video": "",
       "icon": "Lamp",
-      "highlights": ["Live performance", "Folk atmosphere", "Custom event flow"],
+      "highlights": [
+        "Live performance",
+        "Folk atmosphere",
+        "Custom event flow"
+      ],
       "featured": true,
       "displayOrder": 1,
       "bookingCta": "Enquire about Jago"
@@ -191,7 +232,11 @@
       "galleryImages": [],
       "video": "",
       "icon": "Sparkles",
-      "highlights": ["Punjabi folk artists", "Audience connection", "Event-tailored format"],
+      "highlights": [
+        "Punjabi folk artists",
+        "Audience connection",
+        "Event-tailored format"
+      ],
       "featured": true,
       "displayOrder": 2,
       "bookingCta": "Plan folk entertainment"
@@ -208,7 +253,11 @@
       "galleryImages": [],
       "video": "",
       "icon": "Mic2",
-      "highlights": ["Event & wedding MC", "Guest engagement", "Run-sheet coordination"],
+      "highlights": [
+        "Event & wedding MC",
+        "Guest engagement",
+        "Run-sheet coordination"
+      ],
       "featured": true,
       "displayOrder": 3,
       "bookingCta": "Enquire about hosting"
@@ -225,7 +274,11 @@
       "galleryImages": [],
       "video": "",
       "icon": "Drum",
-      "highlights": ["Live dhol", "Entrances & highlights", "Flexible timing"],
+      "highlights": [
+        "Live dhol",
+        "Entrances & highlights",
+        "Flexible timing"
+      ],
       "featured": false,
       "displayOrder": 4,
       "bookingCta": "Book the beat"
@@ -242,7 +295,11 @@
       "galleryImages": [],
       "video": "",
       "icon": "AudioLines",
-      "highlights": ["DJ entertainment", "Lighting", "Sound"],
+      "highlights": [
+        "DJ entertainment",
+        "Lighting",
+        "Sound"
+      ],
       "featured": false,
       "displayOrder": 5,
       "bookingCta": "Shape your production"
@@ -259,7 +316,11 @@
       "galleryImages": [],
       "video": "",
       "icon": "Gem",
-      "highlights": ["Tailored planning", "Multiple entertainment options", "Wedding focus"],
+      "highlights": [
+        "Tailored planning",
+        "Multiple entertainment options",
+        "Wedding focus"
+      ],
       "featured": false,
       "displayOrder": 6,
       "bookingCta": "Start planning"
@@ -276,7 +337,10 @@
       "galleryImages": [],
       "video": "",
       "icon": "Music2",
-      "highlights": ["Draft content", "Confirm inclusions before publishing"],
+      "highlights": [
+        "Draft content",
+        "Confirm inclusions before publishing"
+      ],
       "featured": false,
       "displayOrder": 7,
       "bookingCta": "Ask about Sangeet"
@@ -293,7 +357,10 @@
       "galleryImages": [],
       "video": "",
       "icon": "PartyPopper",
-      "highlights": ["Draft content", "Confirm availability by enquiry"],
+      "highlights": [
+        "Draft content",
+        "Confirm availability by enquiry"
+      ],
       "featured": false,
       "displayOrder": 8,
       "bookingCta": "Discuss your celebration"
@@ -307,18 +374,148 @@
     "imageAlt": "Cinematic concept artwork of a royal Punjabi celebration",
     "note": "Original concept artwork; replace with approved performance photography when available.",
     "steps": [
-      { "number": "01", "title": "Tell us the feeling", "text": "Share your date, venue and the atmosphere you want to create." },
-      { "number": "02", "title": "Shape the experience", "text": "Choose the entertainment moments that fit your programme." },
-      { "number": "03", "title": "Celebrate fully", "text": "Bring your people together for a night rich in rhythm and connection." }
+      {
+        "number": "01",
+        "title": "Tell us the feeling",
+        "text": "Share your date, venue and the atmosphere you want to create."
+      },
+      {
+        "number": "02",
+        "title": "Shape the experience",
+        "text": "Choose the entertainment moments that fit your programme."
+      },
+      {
+        "number": "03",
+        "title": "Celebrate fully",
+        "text": "Bring your people together for a night rich in rhythm and connection."
+      }
     ]
   },
-  "gallery": [],
+  "gallerySection": {
+    "title": "Live in Action",
+    "tagline": "Feel the rhythm. Live the celebration.",
+    "emptyArtwork": "/images/preetsiyaan-royal-hero.png",
+    "emptyTitle": "The next reel is on its way.",
+    "emptyDescription": "From the first dhol beat to the last dance, Punjabi live entertainment brings people of all backgrounds together."
+  },
+  "gallery": [
+    {
+      "id": "video_insta1_DghUbGlzvVw",
+      "type": "video",
+      "title": "Jaggo Fusion",
+      "category": "Jaggo",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797218143/IMG_9836.mov",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_4/v1797218143/IMG_9836.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/p/DghUbGlzvVw/",
+      "featured": false,
+      "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    },
+    {
+      "id": "video_insta2_DgHduJGhG9i",
+      "type": "video",
+      "title": "Jaggo Fusion",
+      "category": "Jaggo",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797218143/IMG_9835.mov",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_7/v1797218143/IMG_9835.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/p/DgHduJGhG9i/",
+      "featured": false,
+      "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    },
+    {
+      "id": "video_insta3_DCGJkPCAU9z",
+      "type": "video",
+      "title": "Jaggo Fusion",
+      "category": "Jaggo",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797220561/83f2b4a0c12f4a94a143aeef4b7cf9ad.mp4",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_1/v1797220561/83f2b4a0c12f4a94a143aeef4b7cf9ad.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/reels/DCGJkPCAU9z/",
+      "featured": false,
+      "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    },
+    {
+      "id": "video_insta4_DgHduJGhG9i",
+      "type": "video",
+      "title": "Jaggo Fusion",
+      "category": "Jaggo",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797220572/be5d3d00817d41738596e94e41678cde.mp4",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_5/v1797220572/be5d3d00817d41738596e94e41678cde.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/p/DgHduJGhG9i/",
+      "featured": false,
+      "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    },
+    {
+      "id": "video_insta5_DgHduJGhG9i",
+      "type": "video",
+      "title": "Jaggo Fusion",
+      "category": "Jaggo",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797220580/WhatsApp_Video_2026-12-14_at_14.49.55.mp4",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_1/v1797220580/WhatsApp_Video_2026-12-14_at_14.49.55.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/jagowithpreetsiyaan",
+      "featured": false,
+      "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    },
+    {
+      "id": "video_insta6_DgHduJGhG9i",
+      "type": "video",
+      "title": "Jaggo Fusion",
+      "category": "Jaggo",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797220572/be5d3d00817d41738596e94e41678cde.mp4",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_1/v1797220572/be5d3d00817d41738596e94e41678cde.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/jagowithpreetsiyaan",
+      "featured": false,
+      "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    }
+  ],
   "socialMedia": {
-    "instagram": { "label": "Instagram", "handle": "@jagowithpreetsiyaan", "url": "https://www.instagram.com/jagowithpreetsiyaan" },
-    "facebook": { "label": "Facebook", "handle": "jagowithpreetsiyaan", "url": "https://facebook.com/jagowithpreetsiyaan" },
-    "tiktok": { "label": "TikTok", "handle": "@jagowithpreetsiya", "url": "https://www.tiktok.com/@jagowithpreetsiya" },
-    "whatsapp": { "label": "WhatsApp", "handle": "+61 422 542 030", "url": "https://wa.link/f0rgzu" },
-    "youtube": { "label": "YouTube", "handle": "", "url": "" }
+    "instagram": {
+      "label": "Instagram",
+      "handle": "@jagowithpreetsiyaan",
+      "url": "https://www.instagram.com/jagowithpreetsiyaan"
+    },
+    "facebook": {
+      "label": "Facebook",
+      "handle": "jagowithpreetsiyaan",
+      "url": "https://facebook.com/jagowithpreetsiyaan"
+    },
+    "tiktok": {
+      "label": "TikTok",
+      "handle": "@jagowithpreetsiya",
+      "url": "https://www.tiktok.com/@jagowithpreetsiya"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "handle": "+61 422 542 030",
+      "url": "https://wa.link/f0rgzu"
+    },
+    "youtube": {
+      "label": "YouTube",
+      "handle": "",
+      "url": ""
+    }
   },
   "socialHighlights": [],
   "events": [],
@@ -349,7 +546,10 @@
       "registrationUrl": "",
       "ticketStatus": "available",
       "maximumCapacity": null,
-      "organiser": { "name": "Sample Organiser", "url": "" },
+      "organiser": {
+        "name": "Sample Organiser",
+        "url": ""
+      },
       "terms": "Demo fixture only."
     },
     {
@@ -378,7 +578,10 @@
       "registrationUrl": "https://example.com/sample-registration",
       "ticketStatus": "available",
       "maximumCapacity": null,
-      "organiser": { "name": "Sample Organiser", "url": "" },
+      "organiser": {
+        "name": "Sample Organiser",
+        "url": ""
+      },
       "terms": "Demo fixture only."
     },
     {
@@ -407,11 +610,124 @@
       "registrationUrl": "",
       "ticketStatus": "enquiry",
       "maximumCapacity": null,
-      "organiser": { "name": "Sample Organiser", "url": "" },
+      "organiser": {
+        "name": "Sample Organiser",
+        "url": ""
+      },
       "terms": "Demo fixture only."
     }
   ],
-  "testimonials": [],
+  "testimonialsSection": {
+    "title": "Words From Our Clients",
+    "tagline": "Real celebrations. Real memories. Real appreciation.",
+    "emptyDescription": "Client stories will appear here as they’re shared with permission."
+  },
+  "testimonials": [
+    {
+      "id": "google-review-simardeep-singh-bajwa",
+      "displayName": "Simardeep Singh bajwa",
+      "reviewText": "Praised Preet's energetic Jago, Boliyan and reception performances, excellent hosting and stress-free wedding entertainment service.",
+      "eventType": "Wedding, Jago & Reception",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": 5,
+      "sourceUrl": "https://www.google.com/maps?cid=3907192048731635244",
+      "publicationStatus": "approved",
+      "featured": true,
+      "displayOrder": 10
+    },
+    {
+      "id": "google-review-onkar-singh",
+      "displayName": "Onkar Singh",
+      "reviewText": "Appreciated the professionalism, energy and entertainment that made the wedding's Jago celebration memorable.",
+      "eventType": "Wedding Jago",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": 5,
+      "sourceUrl": "https://www.google.com/maps?cid=3907192048731635244",
+      "publicationStatus": "approved",
+      "featured": true,
+      "displayOrder": 20
+    },
+    {
+      "id": "google-review-samandeep-kaur-ahluwalia",
+      "displayName": "Samandeep Kaur Ahluwalia",
+      "reviewText": "Highlighted the team's coordination, lively atmosphere, passion and engaging performance.",
+      "eventType": "",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": 5,
+      "sourceUrl": "https://www.google.com/maps?cid=3907192048731635244",
+      "publicationStatus": "approved",
+      "featured": false,
+      "displayOrder": 30
+    },
+    {
+      "id": "google-review-deepti-soni",
+      "displayName": "Deepti soni",
+      "reviewText": "Booked Preet for her daughter's 18th birthday after seeing him at a wedding, praising his energetic entertainment and Boliyan performances.",
+      "eventType": "18th Birthday Celebration",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": 5,
+      "sourceUrl": "https://www.google.com/maps?cid=3907192048731635244",
+      "publicationStatus": "approved",
+      "featured": true,
+      "displayOrder": 40
+    },
+    {
+      "id": "google-review-rk-rk",
+      "displayName": "RK RK",
+      "reviewText": "Highly recommended Preet for his energetic Jago performance at a family wedding and the joyful atmosphere he created.",
+      "eventType": "Wedding Jago",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": 5,
+      "sourceUrl": "https://www.google.com/maps?cid=3907192048731635244",
+      "publicationStatus": "approved",
+      "featured": false,
+      "displayOrder": 50
+    },{
+      "id": "client-review-atwal-family",
+      "displayName": "Atwal Family",
+      "reviewText": "Thank you once again for last night. You were amazing!!!",
+      "eventType": "Wedding Jaggo",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": null,
+      "sourceUrl": "",
+      "publicationStatus": "approved",
+      "featured": false,
+      "displayOrder": 60
+    },
+    {
+      "id": "client-review-paramjeet-kaur",
+      "displayName": "Paramjeet Kaur Ji",
+      "reviewText": "Thankyou for last night.We loved every bit of it. 🙏",
+      "eventType": "Daughter's Jaggo",
+      "imageUrl": "",
+      "imageAlt": "",
+      "screenshotUrl": "",
+      "screenshotApproved": false,
+      "rating": null,
+      "sourceUrl": "",
+      "publicationStatus": "approved",
+      "featured": false,
+      "displayOrder": 70
+    }
+  ],
   "faq": [
     {
       "id": "availability",
@@ -443,8 +759,24 @@
     "eyebrow": "Begin your celebration",
     "title": "Let’s create a night your people will remember.",
     "description": "Share the essentials and continue the conversation directly on WhatsApp. No enquiry is submitted to a server until a form endpoint is configured.",
-    "eventTypes": ["Wedding", "Jago", "Sangeet", "Mehndi", "Haldi", "Reception", "Community event", "Other"],
-    "serviceOptions": ["Live Jago", "Punjabi folk entertainment", "Wedding & event hosting", "Dhol", "DJ, lighting & sound", "Other / not sure yet"],
+    "eventTypes": [
+      "Wedding",
+      "Jago",
+      "Sangeet",
+      "Mehndi",
+      "Haldi",
+      "Reception",
+      "Community event",
+      "Other"
+    ],
+    "serviceOptions": [
+      "Live Jago",
+      "Punjabi folk entertainment",
+      "Wedding & event hosting",
+      "Dhol",
+      "DJ, lighting & sound",
+      "Other / not sure yet"
+    ],
     "consentLabel": "I agree to be contacted about this enquiry.",
     "submitLabel": "Send enquiry",
     "fallbackLabel": "Continue on WhatsApp",
@@ -462,18 +794,43 @@
       {
         "title": "Explore",
         "links": [
-          { "label": "About", "href": "#about" },
-          { "label": "Experiences", "href": "#services" },
-          { "label": "Events", "href": "#events" },
-          { "label": "Contact", "href": "#contact" }
+          {
+            "label": "About",
+            "href": "#about"
+          },
+          {
+            "label": "Experiences",
+            "href": "#services"
+          },
+          {
+            "label": "Events",
+            "href": "#events"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact"
+          }
         ]
       },
       {
         "title": "Follow",
         "links": [
-          { "label": "Instagram", "href": "https://www.instagram.com/jagowithpreetsiyaan" },
-          { "label": "Facebook", "href": "https://facebook.com/jagowithpreetsiyaan" },
-          { "label": "TikTok", "href": "https://www.tiktok.com/@jagowithpreetsiya" }
+          {
+            "label": "Instagram",
+            "href": "https://www.instagram.com/jagowithpreetsiyaan"
+          },
+          {
+            "label": "Profile",
+            "href": "https://www.instagram.com/preetsiyaan/"
+          },
+          {
+            "label": "Facebook",
+            "href": "https://facebook.com/jagowithpreetsiyaan"
+          },
+          {
+            "label": "TikTok",
+            "href": "https://www.tiktok.com/@jagowithpreetsiya"
+          }
         ]
       }
     ],

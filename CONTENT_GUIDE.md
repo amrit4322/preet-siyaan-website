@@ -46,29 +46,57 @@ Edit the matching entry inside `socialMedia`. The Instagram URL and handle flow 
 
 Leave an unconfigured platform URL empty. Do not add access tokens.
 
-## Add approved gallery media
+## Add a video to Live in Action
 
-Add an object to `gallery`:
+Add an entry to `gallery` in `src/data/siteContent.json`. This example is a draft with placeholder URLs. Replace them and set `published` to `true` only once the video and poster are approved.
 
 ```json
 {
-  "id": "unique-media-id",
-  "type": "image",
-  "src": "/images/approved-photo.webp",
-  "thumbnail": "/images/approved-photo-thumb.webp",
-  "alt": "A concise description of the visible moment",
-  "caption": "Approved caption",
-  "category": "Live Jago",
-  "featured": true,
-  "instagramUrl": "https://www.instagram.com/p/genuine-post-id/"
+  "id": "your-unique-video-id",
+  "type": "video",
+  "title": "Approved clip title",
+  "category": "Dhol performance",
+  "caption": "",
+  "videoUrl": "https://res.cloudinary.com/YOUR_CLOUD/video/upload/approved-clip.mp4",
+  "posterUrl": "https://res.cloudinary.com/YOUR_CLOUD/image/upload/approved-poster.webp",
+  "captionsUrl": "",
+  "instagramUrl": "",
+  "featured": false,
+  "displayOrder": 10,
+  "published": false,
+  "eventId": ""
 }
 ```
 
-Place the image in `public/images`. Use only owned or licensed media. Never copy Instagram media unless permission covers website reuse.
+Use a public, direct HTTPS video URL or a site-relative path to a file in `public`. A short, web-optimised vertical 9:16 MP4 (H.264/AAC) with a matching WebP or JPEG poster works well on mobile. Use public Cloudinary delivery URLs and keep API keys and secrets out of the frontend. An Instagram Reel URL is a link for visitors. Google Drive share URLs cannot serve as video sources.
 
-## Add a verified testimonial
+Add an English WebVTT file in `captionsUrl` when the clip has speech or meaningful audio. Captioned external videos and caption files must allow cross-origin requests from the site. `eventId` can record an associated event ID for later use.
 
-Add an object to `testimonials` with a unique `id`, customer name, exact approved review, event type, date, genuine rating and a `sourceUrl` where available. The whole section stays hidden while the array is empty.
+## Add an approved client review
+
+This example shows the fields for a draft in `testimonials`. Keep private drafts and reference screenshots outside the frontend repository, since its JSON and media files ship to browsers.
+
+```json
+{
+  "id": "your-unique-review-id",
+  "displayName": "",
+  "reviewText": "",
+  "eventType": "",
+  "imageUrl": "",
+  "imageAlt": "",
+  "screenshotUrl": "",
+  "screenshotApproved": false,
+  "rating": null,
+  "sourceUrl": "",
+  "publicationStatus": "pending",
+  "featured": false,
+  "displayOrder": 10
+}
+```
+
+Set `publicationStatus` to `"approved"` once the client has approved publication, the exact review text and the display name or anonymous label. Include an event photo or screenshot only with permission for that image. Set `screenshotApproved` to `true` to include the screenshot link. Leave `rating` as `null` unless the client supplied a rating out of five. `sourceUrl` can link to the original public review.
+
+For either section, featured entries appear first, then entries are sorted by ascending `displayOrder`. To remove an entry from the page, set `published` to `false` or move its review status back to `"pending"`. If permission is withdrawn, remove the private text and image files from the source and the media host as well. Both sections have their own empty state. The content filters accept arrays, so a future CMS can supply the same records.
 
 ## Replace images or video
 
@@ -80,7 +108,7 @@ Edit `theme.colors`. These values update CSS variables across the website. Use v
 
 ## Hide a section
 
-In `features`, switch the relevant value from `true` to `false`. Empty testimonials hide automatically; empty events and gallery arrays show intentional, honest empty states.
+In `features`, switch the relevant value from `true` to `false`. Events, Live in Action and Words From Our Clients each have an empty state.
 
 ## Change or disable the opening performance reveal
 
