@@ -797,7 +797,7 @@
     "successMessage": "Thanks — your enquiry has been sent.",
     "unconfiguredMessage": "Direct form delivery is not configured yet. Continue on WhatsApp to send this enquiry now.",
     "formEndpointEnv": "VITE_CONTACT_FORM_ENDPOINT",
-    "publicEmail": "",
+    "publicEmail": "preetsiyaanofficial@gmail.com",
     "phoneDisplay": "+61 422 542 030",
     "phoneHref": "+61422542030",
     "verificationNote": "WhatsApp number and social destinations verified through the official Linktree on 11 November 2026. Public email and street address are intentionally omitted until supplied."
