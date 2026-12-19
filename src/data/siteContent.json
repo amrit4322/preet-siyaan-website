@@ -447,15 +447,15 @@
     {
       "id": "video_insta4_DgHduJGhG9i",
       "type": "video",
-      "title": "Jaggo Fusion",
-      "category": "Jaggo",
+      "title": "Wedding Setup",
+      "category": "Wedding",
       "caption": "",
-      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797220572/be5d3d00817d41738596e94e41678cde.mp4",
-      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_5/v1797220572/be5d3d00817d41738596e94e41678cde.webp",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797654185/DJ1.mp4",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_5/v1797654185/DJ1.webp",
       "captionsUrl": "",
-      "instagramUrl": "https://www.instagram.com/p/DgHduJGhG9i/",
+      "instagramUrl": "https://www.instagram.com/jagowithpreetsiyaan",
       "featured": false,
-      "displayOrder": 10,
+      "displayOrder": 20,
       "published": true,
       "eventId": ""
     },
@@ -486,6 +486,20 @@
       "instagramUrl": "https://www.instagram.com/jagowithpreetsiyaan",
       "featured": false,
       "displayOrder": 10,
+      "published": true,
+      "eventId": ""
+    },   {
+      "id": "video_insta7_DJ2",
+      "type": "video",
+      "title": "Wedding Setup",
+      "category": "Wedding",
+      "caption": "",
+      "videoUrl": "https://res.cloudinary.com/pk1308bs/video/upload/v1797654198/DJ2.mp4",
+      "posterUrl": "https://res.cloudinary.com/pk1308bs/video/upload/so_3/v1797654198/DJ2.webp",
+      "captionsUrl": "",
+      "instagramUrl": "https://www.instagram.com/jagowithpreetsiyaan",
+      "featured": false,
+      "displayOrder": 20,
       "published": true,
       "eventId": ""
     }
