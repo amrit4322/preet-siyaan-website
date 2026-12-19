@@ -34,18 +34,37 @@
       "showHeroParticles": true
     }
   },
-  "seo": {
-    "title": "Preetsiyaan Entertainment | Punjabi Wedding Entertainment",
-    "description": "Live Jago, Punjabi folk entertainment, wedding and event hosting, dhol, DJ, lighting and sound for celebrations.",
-    "defaultSocialImage": "/og.png",
-    "keywords": [
-      "Punjabi wedding entertainment",
-      "live Jago",
-      "Punjabi folk artists",
-      "dhol entertainment",
-      "wedding MC"
-    ]
-  },
+  
+"seo": {
+  "title": "Preet Siyaan Entertainment | Wedding & Event Entertainment Melbourne",
+  "description": "Create unforgettable celebrations with Preet Siyaan Entertainment. Melbourne wedding DJs, MCs, live dhol, Punjabi folk performances, Jago, lighting and sound for celebrations of all cultures.",
+  "defaultSocialImage": "/og.png",
+  "keywords": [
+    "Preet Siyaan Entertainment",
+    "Preetsiyaan Entertainment",
+    "Jago with Preet Siyaan",
+    "wedding entertainment Melbourne",
+    "event entertainment Melbourne",
+    "wedding DJ Melbourne",
+    "wedding MC Melbourne",
+    "multicultural wedding entertainment",
+    "wedding reception entertainment",
+    "live wedding entertainment",
+    "Punjabi folk entertainment",
+    "live Jaggo Melbourne",
+    "live Jago Melbourne",
+    "Dhol player Melbourne",
+    "Dhol player for weddings",
+    "Bhangra performance Melbourne",
+    "Punjabi folk singer Melbourne",
+    "corporate event entertainment Melbourne",
+    "birthday party entertainment Melbourne",
+    "professional event hosting",
+    "DJ lighting and sound Melbourne",
+    "cultural wedding entertainment Australia"
+  ]
+}
+,
   "navigation": {
     "items": [
       {
